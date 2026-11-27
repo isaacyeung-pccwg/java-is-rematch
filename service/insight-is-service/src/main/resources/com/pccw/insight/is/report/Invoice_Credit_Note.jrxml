@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Invoice_Header" pageWidth="842" pageHeight="595" orientation="Landscape" whenNoDataType="AllSectionsNoDetail" columnWidth="842" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" uuid="bf7a835d-c7af-4aa7-a5ac-219ba53f787a">
+	<property name="ireport.zoom" value="4.0"/>
+	<property name="ireport.x" value="2097"/>
+	<property name="ireport.y" value="0"/>
+	<style name="Arial_5" isBlankWhenNull="true" fontName="Arial" fontSize="5"/>
+	<style name="line_0_5">
+		<pen lineWidth="0.25"/>
+	</style>
+	<parameter name="currency" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="voNo" class="java.lang.String">
+		<fieldDescription><![CDATA[voNo]]></fieldDescription>
+	</field>
+	<field name="status" class="java.lang.String">
+		<fieldDescription><![CDATA[status]]></fieldDescription>
+	</field>
+	<field name="originalItemStatus" class="java.lang.String">
+		<fieldDescription><![CDATA[originalItemStatus]]></fieldDescription>
+	</field>
+	<field name="originalItemNo" class="java.lang.String">
+		<fieldDescription><![CDATA[originalItemNo]]></fieldDescription>
+	</field>
+	<field name="dBNo" class="java.lang.String">
+		<fieldDescription><![CDATA[dBNo]]></fieldDescription>
+	</field>
+	<field name="periodTo" class="java.util.Date">
+		<fieldDescription><![CDATA[periodTo]]></fieldDescription>
+	</field>
+	<field name="originalCostItemId" class="java.lang.String">
+		<fieldDescription><![CDATA[originalCostItemId]]></fieldDescription>
+	</field>
+	<field name="periodFrom" class="java.util.Date">
+		<fieldDescription><![CDATA[periodFrom]]></fieldDescription>
+	</field>
+	<field name="originalInvoiceNo" class="java.lang.String">
+		<fieldDescription><![CDATA[originalInvoiceNo]]></fieldDescription>
+	</field>
+	<field name="creditType" class="java.lang.String">
+		<fieldDescription><![CDATA[creditType]]></fieldDescription>
+	</field>
+	<field name="no" class="java.lang.String">
+		<fieldDescription><![CDATA[no]]></fieldDescription>
+	</field>
+	<field name="creditAmount" class="java.lang.Double">
+		<fieldDescription><![CDATA[creditAmount]]></fieldDescription>
+	</field>
+	<field name="originalIsId" class="java.lang.String">
+		<fieldDescription><![CDATA[originalIsId]]></fieldDescription>
+	</field>
+	<field name="description" class="java.lang.String">
+		<fieldDescription><![CDATA[description]]></fieldDescription>
+	</field>
+	<field name="DISBNo" class="java.lang.String">
+		<fieldDescription><![CDATA[DISBNo]]></fieldDescription>
+	</field>
+	<field name="appliedAmount" class="java.lang.Double">
+		<fieldDescription><![CDATA[appliedAmount]]></fieldDescription>
+	</field>
+	<field name="appliedAmountUSD" class="java.lang.Double">
+		<fieldDescription><![CDATA[appliedAmountUSD]]></fieldDescription>
+	</field>
+	<field name="creditAmountUSD" class="java.lang.Double">
+		<fieldDescription><![CDATA[creditAmountUSD]]></fieldDescription>
+	</field>
+	<field name="forTotalAppliedAmount" class="java.lang.Double">
+		<fieldDescription><![CDATA[forTotalAppliedAmount]]></fieldDescription>
+	</field>
+	<field name="forTotalAppliedAmountUSD" class="java.lang.Double">
+		<fieldDescription><![CDATA[forTotalAppliedAmountUSD]]></fieldDescription>
+	</field>
+	<field name="forTotalCreditAmount" class="java.lang.Double">
+		<fieldDescription><![CDATA[forTotalCreditAmount]]></fieldDescription>
+	</field>
+	<field name="forTotalCreditAmountUSD" class="java.lang.Double">
+		<fieldDescription><![CDATA[forTotalCreditAmountUSD]]></fieldDescription>
+	</field>
+	<variable name="creditAmount_1" class="java.lang.Double" calculation="Sum">
+		<variableExpression><![CDATA[$F{forTotalCreditAmount}]]></variableExpression>
+	</variable>
+	<variable name="appliedAmount_1" class="java.lang.Double" calculation="Sum">
+		<variableExpression><![CDATA[$F{forTotalAppliedAmount}]]></variableExpression>
+	</variable>
+	<variable name="creditAmountUSD_1" class="java.lang.Double" calculation="Sum">
+		<variableExpression><![CDATA[$F{forTotalCreditAmountUSD}]]></variableExpression>
+	</variable>
+	<variable name="appliedAmountUSD_1" class="java.lang.Double" calculation="Sum">
+		<variableExpression><![CDATA[$F{forTotalAppliedAmountUSD}]]></variableExpression>
+	</variable>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="31" splitType="Stretch">
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="23" y="18" width="1" height="13" uuid="c8515127-d80d-4400-ad37-82de5b98de74"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="90" y="18" width="1" height="13" uuid="74377320-c7f2-49b7-a21a-531552b810c6"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="147" y="18" width="1" height="13" uuid="f0230642-de5e-47b1-9641-3d1d4a9dd511"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="199" y="18" width="1" height="13" uuid="51992057-ced6-4f79-b748-b469587ba05c"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="248" y="18" width="1" height="13" uuid="3b795b58-4e2a-4456-8e4f-47a6093316d9"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="300" y="18" width="1" height="13" uuid="2f39e463-8e71-4101-987b-1146d06e8c32"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="345" y="18" width="1" height="13" uuid="35fffa89-695a-4fd7-bbf1-00768eec66fa"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="395" y="18" width="1" height="13" uuid="07dbba19-4501-4cb5-906f-2fb9a2f06038"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="442" y="18" width="1" height="13" uuid="d27af7c1-c86c-4057-a063-13a1babe0b2c"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="500" y="18" width="1" height="13" uuid="ac1420c6-3632-4c45-b886-206d4479d743"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="585" y="18" width="1" height="13" uuid="b272d8c5-281c-45a6-bbb7-7c43e2fed009"/>
+			</line>
+			<staticText>
+				<reportElement x="2" y="17" width="18" height="14" uuid="f3f614a2-1c81-420a-8119-2d55782c7c04"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[No. ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="2" y="1" width="185" height="14" uuid="dc1032d4-ebb7-42ab-81b6-c5172333cdbf"/>
+				<textElement>
+					<font fontName="Arial" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Credit Note Item(s)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="25" y="17" width="64" height="14" uuid="98414427-efa7-42cb-b9a6-e7f3cc55eccd"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Item Description]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="91" y="17" width="56" height="14" uuid="c21182d2-4d35-4ced-af32-9e8f87907251"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Period From]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="149" y="17" width="48" height="14" uuid="3808d133-f9b6-4be1-b8d3-9d088d72b047"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Period To]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="201" y="17" width="44" height="14" uuid="bf857484-9777-4896-bf8a-1cc6fffa8828"/>
+				<textElement textAlignment="Right">
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CN Amount]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="252" y="17" width="46" height="14" uuid="45baafef-a0af-40ff-b862-aa6d7e81f693"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Item Status]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="302" y="17" width="40" height="14" uuid="66efe129-a7a5-4449-8a13-f5abd47ec0b3"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[DB No.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="349" y="17" width="48" height="14" uuid="7c8868e3-39af-4ece-8a86-6961e23e5c1b"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CN Type]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="397" y="17" width="42" height="14" uuid="73b1ef17-a06e-4d0a-9929-b19e26fb2251"/>
+				<textElement textAlignment="Right">
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Applied
+Amount]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="445" y="17" width="54" height="14" uuid="14e0b27a-753d-4256-98c0-b4525019f7da"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Original IS ID]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="505" y="17" width="79" height="14" uuid="26a79eb6-40e4-43c7-a50f-00064a1b188f"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Original Invoice No.]]></text>
+			</staticText>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="621" y="18" width="1" height="13" uuid="4a0b730a-b8f4-4980-ab24-33be1f371745"/>
+			</line>
+			<staticText>
+				<reportElement x="587" y="17" width="34" height="14" uuid="07eda400-930b-4695-8797-31c9524bf46e"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Item No.]]></text>
+			</staticText>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="669" y="18" width="1" height="13" uuid="b8c2f434-94f1-4e8b-92bd-f3836abc8cfc"/>
+			</line>
+			<staticText>
+				<reportElement x="622" y="17" width="46" height="14" uuid="fc476536-0a4e-4db8-aafb-f8405bf8ce79"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Item Status]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="671" y="17" width="47" height="14" uuid="6eabaad9-a8bd-4b0c-af06-ed7abb849a6f"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Cost Item ID]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="721" y="17" width="32" height="14" uuid="9ef1cbe8-255b-490a-9025-5293a5bad48e"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[VO No.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="754" y="17" width="33" height="14" uuid="e613c9af-65d8-415f-b64c-9ed8c0bdc477"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[DISB No.]]></text>
+			</staticText>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="753" y="18" width="1" height="13" uuid="f037cd73-de77-47e6-81b3-151ef57f79d4"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="719" y="18" width="1" height="13" uuid="c403515f-db25-4553-9d9e-1db348fc415d"/>
+			</line>
+			<line>
+				<reportElement style="line_0_5" x="0" y="0" width="791" height="1" uuid="163b195f-99aa-4c1c-8c4e-c1aeee44dd09"/>
+			</line>
+			<line>
+				<reportElement style="line_0_5" x="0" y="17" width="791" height="1" uuid="5ae91040-2a57-46c6-9837-3b31211fb5a7"/>
+			</line>
+			<line>
+				<reportElement style="line_0_5" x="0" y="30" width="791" height="1" uuid="0f0c5d13-79bf-4692-ac50-482756551785"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="791" y="0" width="1" height="30" uuid="d7cdc5a8-7182-4f3f-a076-e0d1eb2e55df"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="0" y="0" width="1" height="30" uuid="0a30e25f-a696-4a08-b1db-6bc97f168acb"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="10">
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="23" y="0" width="1" height="9" uuid="5d4947b2-d8a1-4621-b81d-b99326fbca33"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="90" y="0" width="1" height="9" uuid="7acbf72d-5b00-4d64-ae6e-917ea85c9cd0"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="147" y="0" width="1" height="9" uuid="8a1b3e86-bc03-4505-8dc4-1872c743de4f"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="199" y="0" width="1" height="9" uuid="18c778d5-5ac5-4b3c-be55-13141b0394d6"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="248" y="0" width="1" height="9" uuid="484c934a-298e-460a-9e25-4104fe35b789"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="300" y="0" width="1" height="9" uuid="f7fb9ca9-a6f7-4f52-a48b-820ac2d4fb42"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="345" y="0" width="1" height="9" uuid="08b61c9d-5271-44ac-87d6-ad010294849c"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="395" y="0" width="1" height="9" uuid="133b5f64-cf12-4084-bbb1-a94f94e048fa"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="442" y="0" width="1" height="9" uuid="a9980dcf-2e80-4826-926f-b28b56b65146"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="500" y="0" width="1" height="9" uuid="a4d4214c-0bcf-4703-b8c0-db867adb9c6d"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="585" y="0" width="1" height="9" uuid="94d011a3-227e-47cc-bd8d-a43246faacae"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="621" y="0" width="1" height="9" uuid="ad0caf18-f8c0-4a2b-a2af-89dbb8b1e80a"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="669" y="0" width="1" height="9" uuid="65e29547-8515-4d0a-b05c-8db2fc389702"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="0" y="0" width="1" height="10" uuid="53757519-1d4a-493b-8119-4bd9158ffcc0"/>
+			</line>
+			<line>
+				<reportElement style="line_0_5" positionType="FixRelativeToBottom" x="1" y="9" width="791" height="1" uuid="a392896e-569a-45f3-896c-0502a22d3de5"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="791" y="0" width="1" height="9" uuid="ef761129-bf35-4165-8bca-c139065eec89"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="719" y="0" width="1" height="9" uuid="19570a47-9ede-4793-a106-bf15d2e80103"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="753" y="0" width="1" height="9" uuid="0758bb10-3130-4e20-9f24-e9116a409a53"/>
+			</line>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="2" y="1" width="21" height="8" isPrintWhenDetailOverflows="true" uuid="a95a18aa-963c-4369-aa7e-1d4bb92e1473"/>
+				<textElement>
+					<font fontName="Arial" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{no}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="25" y="1" width="64" height="8" isPrintWhenDetailOverflows="true" uuid="07a96127-4674-4c86-ac24-0e03b40b71df"/>
+				<textFieldExpression><![CDATA[$F{description}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true" pattern="dd-MMM-yyyy">
+				<reportElement style="Arial_5" x="91" y="1" width="56" height="8" isPrintWhenDetailOverflows="true" uuid="7f851fb1-4490-4fbd-9356-4fc2f409d3fe"/>
+				<textFieldExpression><![CDATA[$F{periodFrom}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true" pattern="dd-MMM-yyyy">
+				<reportElement style="Arial_5" x="148" y="1" width="49" height="8" isPrintWhenDetailOverflows="true" uuid="811fa3aa-560e-4ff9-985c-54a904cbed13"/>
+				<textFieldExpression><![CDATA[$F{periodTo}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true" pattern="">
+				<reportElement style="Arial_5" x="201" y="1" width="44" height="8" isPrintWhenDetailOverflows="true" uuid="497e5cc6-d2a8-442b-974f-51cebe8f8b74"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$F{creditAmount}<0?-$F{creditAmount}:$F{creditAmount}]]></textFieldExpression>
+				<patternExpression><![CDATA[$F{creditAmount}< 0 ? "(#,##0.00)":"#,##0.00"]]></patternExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="250" y="1" width="48" height="8" isPrintWhenDetailOverflows="true" uuid="501c3864-94b3-490d-9e50-39a63866a93d"/>
+				<textFieldExpression><![CDATA[$F{status}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="302" y="1" width="40" height="8" isPrintWhenDetailOverflows="true" uuid="bbd44e50-c62b-4653-858d-240bbdfcec0e"/>
+				<textFieldExpression><![CDATA[$F{dBNo}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="349" y="1" width="46" height="8" isPrintWhenDetailOverflows="true" uuid="aabd4e62-8fb5-480d-8270-2e7ab98eb04e"/>
+				<textFieldExpression><![CDATA[$F{creditType}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true" pattern="">
+				<reportElement style="Arial_5" x="397" y="1" width="42" height="8" isPrintWhenDetailOverflows="true" uuid="9bd773c7-e31e-4fd2-b6ed-e19e645be64b"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$F{appliedAmount}<0?-$F{appliedAmount}:$F{appliedAmount}]]></textFieldExpression>
+				<patternExpression><![CDATA[$F{appliedAmount}< 0 ? "(#,##0.00)":"#,##0.00"]]></patternExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="443" y="1" width="56" height="8" isPrintWhenDetailOverflows="true" uuid="713e6c87-105e-47c7-b3b8-8fb386fe7a5a"/>
+				<textFieldExpression><![CDATA[$F{originalIsId}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="502" y="1" width="82" height="8" isPrintWhenDetailOverflows="true" uuid="5d335969-3da7-4ee7-b40d-b8221277a13d"/>
+				<textFieldExpression><![CDATA[$F{originalInvoiceNo}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+				<reportElement style="Arial_5" x="587" y="1" width="34" height="8" isPrintWhenDetailOverflows="true" uuid="2e4e96a6-835d-4cec-82ad-4f7a5e010e86"/>
+				<textFieldExpression><![CDATA[($F{originalItemNo}== null ? "" : $F{originalItemNo} )]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="623" y="1" width="45" height="8" isPrintWhenDetailOverflows="true" uuid="3a9bdd16-a7bb-4306-9d3a-66c7740ab139"/>
+				<textFieldExpression><![CDATA[$F{originalItemStatus}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="671" y="1" width="47" height="8" isPrintWhenDetailOverflows="true" uuid="b7435847-1415-4318-b59e-bf6da35e6219"/>
+				<textFieldExpression><![CDATA[$F{originalCostItemId}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="721" y="1" width="32" height="8" isPrintWhenDetailOverflows="true" uuid="3808b980-801f-4e5a-89e2-8cce7f902f1a"/>
+				<textFieldExpression><![CDATA[$F{voNo}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="754" y="1" width="33" height="8" isPrintWhenDetailOverflows="true" uuid="973c4615-54ef-461e-8f27-c18dc568a644"/>
+				<textFieldExpression><![CDATA[$F{DISBNo}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="29" splitType="Stretch">
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="90" y="0" width="1" height="21" uuid="eeabf06d-2d5b-40e1-b0f0-beb9bbf4e102"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="199" y="0" width="1" height="21" uuid="e74c88a4-b98b-41a0-83d5-ad109b01f2a3"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="248" y="0" width="1" height="21" uuid="d1d98a44-ac1b-4e91-88f4-6cfc87e174f3"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="395" y="0" width="1" height="21" uuid="690374ce-ca9d-44ad-8d16-3564f4e80574"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="442" y="0" width="1" height="21" uuid="c24bdea5-f5a7-49fa-aba4-88dec94fd023"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="0" y="-1" width="1" height="21" uuid="29536cb3-1682-4adf-8a8a-1ef06342b92b"/>
+			</line>
+			<line>
+				<reportElement style="line_0_5" x="1" y="10" width="791" height="1" uuid="56f7bd4f-a4c2-4c31-8286-943690d404ac"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="791" y="0" width="1" height="21" uuid="97c1073b-c5f2-4510-b556-a172c89627ec"/>
+			</line>
+			<line>
+				<reportElement style="line_0_5" x="1" y="20" width="791" height="1" uuid="c13d8cea-a5f3-41db-93d4-85491f5e26b5"/>
+			</line>
+			<staticText>
+				<reportElement x="91" y="11" width="95" height="10" uuid="566c8986-755a-4446-aca6-b3f1ed3d816c"/>
+				<textElement>
+					<font fontName="Arial" size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Subtotal (USD)]]></text>
+			</staticText>
+			<textField pattern="">
+				<reportElement style="Arial_5" x="201" y="0" width="44" height="10" uuid="986d9d40-4806-4b87-8586-15bf39e4ba5c"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$V{creditAmount_1}<0?-$V{creditAmount_1}:$V{creditAmount_1}]]></textFieldExpression>
+				<patternExpression><![CDATA[$V{creditAmount_1}< 0 ? "(#,##0.00)":"#,##0.00"]]></patternExpression>
+			</textField>
+			<textField pattern="">
+				<reportElement style="Arial_5" x="397" y="0" width="42" height="10" uuid="a50f95d6-2615-4c8e-9375-3a748596dbda"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$V{appliedAmount_1}<0?-$V{appliedAmount_1}:$V{appliedAmount_1}]]></textFieldExpression>
+				<patternExpression><![CDATA[$V{appliedAmount_1}< 0 ? "(#,##0.00)":"#,##0.00"]]></patternExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement style="Arial_5" x="201" y="11" width="44" height="9" uuid="0c2c91eb-6a9a-40fd-8a54-c0a7f9b6433f"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$V{creditAmountUSD_1}<0?-$V{creditAmountUSD_1}:$V{creditAmountUSD_1}]]></textFieldExpression>
+				<patternExpression><![CDATA[$V{creditAmountUSD_1}< 0 ? "(#,##0.00)":"#,##0.00"]]></patternExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement style="Arial_5" x="397" y="11" width="42" height="9" uuid="8aa9591e-735d-44f4-84c8-650c32f8fc50"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$V{appliedAmountUSD_1}<0?-$V{appliedAmountUSD_1}:$V{appliedAmountUSD_1}]]></textFieldExpression>
+				<patternExpression><![CDATA[$V{appliedAmountUSD_1}< 0 ? "(#,##0.00)":"#,##0.00"]]></patternExpression>
+			</textField>
+			<textField>
+				<reportElement mode="Transparent" x="91" y="0" width="108" height="11" forecolor="#000000" backcolor="#FFFFFF" uuid="6ba3d21f-495f-4085-899b-1bf737ba8bff"/>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="8" isBold="true" isItalic="false" isUnderline="false" isStrikeThrough="false" pdfEncoding="Cp1252" isPdfEmbedded="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Subtotal (" + $P{currency} + ")"]]></textFieldExpression>
+			</textField>
+		</band>
+	</summary>
+</jasperReport>

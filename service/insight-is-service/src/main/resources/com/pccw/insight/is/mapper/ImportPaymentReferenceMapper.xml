@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="com.pccw.insight.is.mapper.ImportPaymentReferenceMapper">
+
+	<select id="getCompanyInfoByInvoiceDb" resultType="map">
+		select CoName,
+		SignedCo from tblCo_Entities where Active=1 and CoCode =
+		#{invoiceDatabaseNo}
+	</select>
+
+	<select id="checkDisbNumExist" resultType="Integer">
+		select count(*) from
+		tblISDisbursement where DisbNum = #{disbursementNo} and
+		SignedCo =
+		${signedCo}
+	</select>
+	<select id="checkVendorCodeExist" resultType="String">
+		select CoName FROM
+		tblVendor where EpicorCode = #{vendorCode} limit 1
+	</select>
+	<select id="getIsIdStatusByVoucher" resultType="map">
+		SELECT i.ID as
+		isId,
+		i.InvoiceStatus as invoiceStatus
+		FROM tblISInvoice i, tblISVoucher
+		v
+		WHERE i.ID = v.InvoiceID and v.VoucherNum = #{applyToNum} and
+		i.SignedCo =
+		${signedCo}
+	</select>
+	<select id="checkVoucherExist" resultType="Integer">
+		select count(*) from
+		tblISVoucher where VoucherNum = #{applyToNum}
+	</select>
+
+	<select id="getVoucherInfo" resultType="map">
+		select ID as id,
+		InvoiceID, DisbursementID from tblISVoucher where VoucherNum =
+		#{voucherNumber} and InvoiceID = #{isId}
+	</select>
+
+	<select id="getInvCurrentStep" resultType="map">
+		SELECT i.ID, i.InvCurrentStep
+		FROM tblISInvoice i, tblISVoucher v
+		WHERE i.ID = v.InvoiceID and v.VoucherNum = #{applyToNum} and i.SignedCo
+		= ${signedCo}
+	</select>
+
+
+
+	<insert id="addIsDisbursement" parameterType="com.pccw.insight.is.dto.AddIsDisbursementDTO"
+		useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+		insert into
+		tblISDisbursement (SignedCo, DisbNum, PaymentMethod, Currency, Amount,
+		PaymentReference,
+		CreateUser, CreateDate, BankReference, PaymentDate,
+		LastUpdUser, LastUpdDate)
+		values (${signedCo}, #{disbursementNo},
+		#{paymentMethod}, #{currency},
+		#{amount}, #{paymentRef}, #{userName},
+		now() , #{bankRef} ,
+		#{paymentDate} , #{userName}, now())
+	</insert>
+
+	<insert id="createIsPayment" parameterType="com.pccw.insight.is.dto.BatchCreatePaymentDTO"
+		useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+		insert into tblISPayment (
+		<if test="disbId != 0">
+			DisbursementID,
+		</if>
+		DisbAmount, VoucherID, VoucherAmount, CreateUser, CreateDate,
+		LastUpdUser, LastUpdDate) values (
+		<if test="disbId != 0">
+			${disbId} ,
+		</if>
+		#{disbAmount}, #{voucherId}, #{voucherAmount}, #{createUser},
+		<if test="createDate != null">
+			#{createDate},
+		</if>
+		<if test="createDate == null">
+			NOW() ,
+		</if>
+		#{lastUpdateUser}
+		<if test="lastUpdateDate != null">
+			, #{lastUpdateDate}
+		</if>
+		<if test="lastUpdateDate == null">
+			,NOW()
+		</if>
+		)
+	</insert>
+
+	<update id="updateVoucherNotes" parameterType="com.pccw.insight.is.dto.BatchCreatePaymentDTO">
+		update
+		tblISVoucher set Notes = "Processed" where ID = #{voucherId}
+	</update>
+
+
+</mapper>

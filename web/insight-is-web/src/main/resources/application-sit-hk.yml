@@ -1,0 +1,62 @@
+#apiPathMapping: "app,api.test.corp.consoleconnect.com;esb,dev-inapi-gw.it.pccwglobal.com:8243"
+apiPathMapping: ''
+apiPrefix: ''
+#apiServer: https://dev-inapi-gw.it.pccwglobal.com:8243
+apiServer: ''
+apiService: ''
+apiServleEnable: true
+apiServletUrlMappings: /restful/*
+apiToken: '{cipher}AgAzlfgI8it5MunkxOduYj62whqIrpasBu7fmZGFC2dYmN+K06JOT6ZYOy5w4IMTlZC3t5/r9Uf4CSnmystnu0wo+FM7ubPvMkvw4YK7qdiqH0lIzJGUzOMk8oxSoV6eo9XwZhKAMNKBAVP8OGhN+z7fkTGazywpHhpUZ83faa/ye1d01Kp4i6WJoP3DvjgOH4HQD5u7npVKcwOAdxrFv5VvSzTLGDtTd0fwuffw+NU9RtLsGqOhh4Bp02apk8BELbYLdpZxQLHa/KL2k3mR2mUsB0mWmXk/neKTty4GpAC3WSJS4P1AUn7Rf8o3L/Vx9UoMZNpX0YDZmFIAUDXp1RbHUi5JPLKGSQ9nbgZeuNChLPcUvXHLth72ej4lZOcZ/PXQW3Gz7DSC2xIOjo6O1NCha0W51qPzocN6ORSRQILjNvzH1WWJL1UBzPvAdHG2uPC7j2lHBZngvLiXYsil5Do6ghiMx/7mudV3p8jEQ7ConLQmKqexTshmgJySfqD+0s82NuOKf8SpMwgL0Bl7tDtJ/fyzcVimv6lBm9P233Z95UvN+TdH8bLEChcI/GsRwSiHKCIlSGxn1x6CxIMM/40VjYVXKOfi8pYCOcknzeFzmlrQwCf5YHRKMZzS6F6NZY3ze0lH98XzvnB5o9jMdtmdzCk/9oNx1YJUtvHk9xYK1xRgDgmUEPdwaVZWnH6syXw3eyeA5FWd/VUFUV2PxCI6+5EXiHztjjTyuUwicXn6lF2MPEDtNX9aZ5IFo/Ywi8Y='
+apiUserkey: '{cipher}AgCbedcJxNyWaqNW2MuaoMYZLcS9UpIltuT19vmUTSu7bH6MfTs+hyyxkrk+6qv++qRygFOs+rGp0XxsFTAG68ouNHvzH3VsJvnPiZkBg/RVtxgLGT1rSVa/mvBo9xtbP0i2mGbgh6E8+BlCSFkWgu/MmvWNicWvMeFws3m+2vARa9cKc5F0hPkI9ZxXuWuDriWbxS7yxXJuIMT9YcOl4tq6H9I99lHgPTzwUJrtLvUq/rWISyJxRHofyCIqAtqDb+ZIDeg+y9Tds5IK7WBIgSjYgmLQ5G+8/znz4/dZs/iRDKvQFUgjzmu+8wISah8UPCLruc5X+h4cItRUtHrZY2Nvz9Ed8GeTcpKXqrkmFI1SeZxaoslSz6YHIK3aUtd0kn0ldQkM4oYiWBSWCfw7nztywES8sFmMWgCsRMIqcutLkq6kA2UPg5EGzB7vSa5jn3qNuFmZCI9rtX+r6mXHJux52yOj2m8k2T1fZe6nyznnOub92TbHpR8shvoG2k9EaLvcDHRNCgNyKmp5CSsfNLCbxs3CvP9a0yua6L7EihfnKdHpX+Vu7nnQbp8wU1u2PldcoA9cF+hZNQM/uV246sanZEt1k7PZeWv2UnFWHvVDBW01jVFC14Ywnsst34Bda9AwOm24ixngMuua8pKl0sbBMmmdgw59MUeJuQCzq7i+YGlLQnwJ2HeoqvNIRUQXMvFm3iWdfykO+62TMkiVuN06qC3ugKX4EpfQ3Gzfn747ah/s0DXwQRS9ncQXRQ1iOmU='
+casServer: https://sso-sit.pccwglobal.com
+casServerLoginUrl: /login
+#currentUserServer: https://dev-inapi-gw.it.pccwglobal.com:8243
+currentUserServer: ''
+currentUserServiceToken: '{cipher}AgAzlfgI8it5MunkxOduYj62whqIrpasBu7fmZGFC2dYmN+K06JOT6ZYOy5w4IMTlZC3t5/r9Uf4CSnmystnu0wo+FM7ubPvMkvw4YK7qdiqH0lIzJGUzOMk8oxSoV6eo9XwZhKAMNKBAVP8OGhN+z7fkTGazywpHhpUZ83faa/ye1d01Kp4i6WJoP3DvjgOH4HQD5u7npVKcwOAdxrFv5VvSzTLGDtTd0fwuffw+NU9RtLsGqOhh4Bp02apk8BELbYLdpZxQLHa/KL2k3mR2mUsB0mWmXk/neKTty4GpAC3WSJS4P1AUn7Rf8o3L/Vx9UoMZNpX0YDZmFIAUDXp1RbHUi5JPLKGSQ9nbgZeuNChLPcUvXHLth72ej4lZOcZ/PXQW3Gz7DSC2xIOjo6O1NCha0W51qPzocN6ORSRQILjNvzH1WWJL1UBzPvAdHG2uPC7j2lHBZngvLiXYsil5Do6ghiMx/7mudV3p8jEQ7ConLQmKqexTshmgJySfqD+0s82NuOKf8SpMwgL0Bl7tDtJ/fyzcVimv6lBm9P233Z95UvN+TdH8bLEChcI/GsRwSiHKCIlSGxn1x6CxIMM/40VjYVXKOfi8pYCOcknzeFzmlrQwCf5YHRKMZzS6F6NZY3ze0lH98XzvnB5o9jMdtmdzCk/9oNx1YJUtvHk9xYK1xRgDgmUEPdwaVZWnH6syXw3eyeA5FWd/VUFUV2PxCI6+5EXiHztjjTyuUwicXn6lF2MPEDtNX9aZ5IFo/Ywi8Y='
+currentUserServiceUrl: /javaCommon/user/currentUser
+devMode: false
+filterEnable: true
+filterUrlPattern: /*
+healthCheckPath: /check
+jwtoken: rO0ABXNyACZvcmcuam9zZTRqLmp3ay5FbGxpcHRpY0N1cnZlSnNvbldlYktleS7tXuAQx3P/AgABTAAJY3VydmVOYW1ldAASTGphdmEvbGFuZy9TdHJpbmc7eHIAH29yZy5qb3NlNGouandrLlB1YmxpY0pzb25XZWJLZXmHF8wJFGyw/gIABloAGHdyaXRlT3V0UHJpdmF0ZUtleVRvSnNvbkwAEGNlcnRpZmljYXRlQ2hhaW50ABBMamF2YS91dGlsL0xpc3Q7TAAKcHJpdmF0ZUtleXQAGkxqYXZhL3NlY3VyaXR5L1ByaXZhdGVLZXk7TAADeDV0cQB+AAFMAAd4NXRTMjU2cQB+AAFMAAN4NXVxAH4AAXhyABlvcmcuam9zZTRqLmp3ay5Kc29uV2ViS2V5XwTUA4zT+RoCAARMAAlhbGdvcml0aG1xAH4AAUwAA2tleXQAE0xqYXZhL3NlY3VyaXR5L0tleTtMAAVrZXlJZHEAfgABTAADdXNlcQB+AAF4cHBzcgAUamF2YS5zZWN1cml0eS5LZXlSZXC9+U+ziJqlQwIABEwACWFsZ29yaXRobXEAfgABWwAHZW5jb2RlZHQAAltCTAAGZm9ybWF0cQB+AAFMAAR0eXBldAAbTGphdmEvc2VjdXJpdHkvS2V5UmVwJFR5cGU7eHB0AAJFQ3VyAAJbQqzzF/gGCFTgAgAAeHAAAACeMIGbMBAGByqGSM49AgEGBSuBBAAjA4GGAAQBsSWvJw8rdYqyyWn26Hj6CQuecfA38r6gX+z2oxjMx+H/FK2yLUOI12n7kdVdvVfAMlkn9h8DEZEHLCL+PuLqraoARw3O/pQru6N4lVk3YwEJdpmTN4PIbYZZo1cBLtiDZ431DEQqBPyIwf37Xrg3rKFRZWaudwE9XvnGzWB9cXC9WZp0AAVYLjUwOX5yABlqYXZhLnNlY3VyaXR5LktleVJlcCRUeXBlAAAAAAAAAAASAAB4cgAOamF2YS5sYW5nLkVudW0AAAAAAAAAABIAAHhwdAAGUFVCTElDdAAHTGVvbkxhaXAAcHNxAH4ACHEAfgAMdXEAfgANAAAAYTBfAgEAMBAGByqGSM49AgEGBSuBBAAjBEgwRgIBAQRBpqSkbC2AY2jmTwwzNH0GpAKZf2t3zd9LFiJyDwjHGRHhDvQf94/lRoqh5kA0ze5YSsY18dmJZFwLXH/dzfCEPpl0AAZQS0NTIzh+cQB+ABB0AAdQUklWQVRFcHBwdAAFUC01MjE=
+logging:
+  level:
+    com:
+      pccw: DEBUG
+      pccwglobal: DEBUG
+
+
+serverName: insight-sit.pccwglobal.com
+
+insight:
+  db:
+    host-port: sit-indb.bss.pccwglobal.com:3306
+    schema: WebHynet
+    user: devdcninis
+    password: '{cipher}AgAUcQBxYlBoVbY09xt0D2NugIDigiG9CTxAN6yvyX33tyd4lcgsTop8gu0wp+XrnjYNJZ3g3Z2oV8FoMD+ElE4RxUL5Qig/WSkROmUm8Ophu6WPTo0+8DYmjrxZI81CBSLOt1hs1lCY07mtjcR6+LbDAd1rU4wvjS4Bt+6/D2nwnscgU3Kzxjpt8pSt+vtflV7b95JzB10qRC0zkhCoaQFuAETkMDwjT7oaztpRnuupemEcmZ7iAWsIztXVoC9HJ62E3awgJQq/qB65msVXtXrhBk0E6HKp8CSx4Sn3zHsko4FUgrw8uMxzIlgApiu+tH1d6Di22WrRqFqZTBz+zf70G4Bcgq3R/pCPPqWF5bJW856oJg2eNXHzEvmkLnak/XUAEO3HHhTBu6iWIjHbLwHkmhSBXXH02xCtj2bHlpGF8oYd2oU0tSArZdDZblj9kygAsTMbZFWYV6wgSXsLdfBjE68P95fun6OpoV5AZupOze0LIDu/5uk7qjzN0y0oA9S1OhSRB74f+jFro6GzSrfCDLGQarlGYJJgKTIkOjlVwrz65+HY5SvurX4WV5Xi1LrgMS4Db6EiKIrV/bXSXQWRS3wBGzy57zeEl9lJgq5HtJnjc/WOwCKVkayxaHGje7cV5nXEMg3SYCn6qm+t+hro3KLI/hjv3FSz2moqaySaJmeFhiVBjiwjjYC3Rma+9RgIT2n217kqS6bdnax3DIx2vhaKduhVR0oBwgHrd9ZfJA=='
+encrypt:
+  key-store:
+    location: ${ENCRYPT_KEYSTORE_LOC}
+    alias: ${ENCRYPT_ALIAS}
+    password: ${ENCRYPT_PASSWORD}
+    secret: ${ENCRYPT_SECRET}
+
+auth0:
+  url: classpath:jwks.json
+  issuer: https://auth.test.consoleconnect.com/
+  audience: api.test.corp.consoleconnect.com
+  claim:
+    key: personUuid
+
+tyk:
+  base-url: https://api.test.corp.consoleconnect.com
+  app:
+    is-rematch:
+      app-uri: cs-is-rematch-service
+      gw-uri: ${tyk.base-url}/${tyk.app.is-rematch.app-uri}
+      oauth-token-uri: https://auth.test.consoleconnect.com/oauth/token
+      client-id: 4JG6kgbyU0UJkw62id5leMU5gzqhIuid
+      client-secret: qsioJ1z-yG2qRgTznodsEuafvcmTJ-WslMupxUylyodKox0Kr0FGgR96ngVGRK30
+      audience: api.test.corp.consoleconnect.com
+
+basePath: /is-service

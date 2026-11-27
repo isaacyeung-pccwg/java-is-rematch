@@ -1,0 +1,50 @@
+host: insight-sit.pccwglobal.com
+
+logging:
+  level:
+    com:
+      pccw: DEBUG
+      pccwglobal: DEBUG
+
+spring:
+  mail:
+    host: smtp.it.pccwglobal.com
+    properties:
+      mail:
+        smtp:
+          port: 25
+        transport:
+          protocol: smtp
+insight:
+  db:
+    host-port: sit-indb.bss.pccwglobal.com:3306
+    schema: WebHynet
+    user: devdcninis
+    password: '{cipher}AgAUcQBxYlBoVbY09xt0D2NugIDigiG9CTxAN6yvyX33tyd4lcgsTop8gu0wp+XrnjYNJZ3g3Z2oV8FoMD+ElE4RxUL5Qig/WSkROmUm8Ophu6WPTo0+8DYmjrxZI81CBSLOt1hs1lCY07mtjcR6+LbDAd1rU4wvjS4Bt+6/D2nwnscgU3Kzxjpt8pSt+vtflV7b95JzB10qRC0zkhCoaQFuAETkMDwjT7oaztpRnuupemEcmZ7iAWsIztXVoC9HJ62E3awgJQq/qB65msVXtXrhBk0E6HKp8CSx4Sn3zHsko4FUgrw8uMxzIlgApiu+tH1d6Di22WrRqFqZTBz+zf70G4Bcgq3R/pCPPqWF5bJW856oJg2eNXHzEvmkLnak/XUAEO3HHhTBu6iWIjHbLwHkmhSBXXH02xCtj2bHlpGF8oYd2oU0tSArZdDZblj9kygAsTMbZFWYV6wgSXsLdfBjE68P95fun6OpoV5AZupOze0LIDu/5uk7qjzN0y0oA9S1OhSRB74f+jFro6GzSrfCDLGQarlGYJJgKTIkOjlVwrz65+HY5SvurX4WV5Xi1LrgMS4Db6EiKIrV/bXSXQWRS3wBGzy57zeEl9lJgq5HtJnjc/WOwCKVkayxaHGje7cV5nXEMg3SYCn6qm+t+hro3KLI/hjv3FSz2moqaySaJmeFhiVBjiwjjYC3Rma+9RgIT2n217kqS6bdnax3DIx2vhaKduhVR0oBwgHrd9ZfJA=='
+encrypt:
+  key-store:
+    location: ${ENCRYPT_KEYSTORE_LOC}
+    alias: ${ENCRYPT_ALIAS}
+    password: ${ENCRYPT_PASSWORD}
+    secret: ${ENCRYPT_SECRET}
+
+auth0:
+  url: classpath:jwks.json
+  issuer: https://auth.test.consoleconnect.com/
+  audience: api.test.corp.consoleconnect.com
+
+tyk:
+  base-url: https://api.test.corp.consoleconnect.com
+  app:
+    is-rematch:
+      app-uri: cs-is-rematch-service
+      gw-uri: ${tyk.base-url}/${tyk.app.is-rematch.app-uri}
+      oauth-token-uri: https://auth.test.consoleconnect.com/oauth/token
+      client-id: 4JG6kgbyU0UJkw62id5leMU5gzqhIuid
+      client-secret: qsioJ1z-yG2qRgTznodsEuafvcmTJ-WslMupxUylyodKox0Kr0FGgR96ngVGRK30
+      audience: api.test.corp.consoleconnect.com
+    bond-common:
+      app-uri: cs-bond-common
+      authorization-api: ${tyk.app.bond-common.app-uri}/auth/checkPermission
+
+basePath: /is-service

@@ -1,0 +1,93 @@
+management:
+  endpoint:
+    env:
+      enabled: true
+    health:
+      show-details: always
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
+spring:
+  cloud:
+    config:
+      enabled: false
+  datasource:
+    jdbc-url: "jdbc:mysql://${insight.db.host-port}/${insight.db.schema}?zeroDateTimeBehavior=convertToNull&useGmtMillisForDatetimes=true&serverTimezone=Hongkong&useSSL=false&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=UTF-8"
+    url: ${spring.datasource.jdbc-url}
+    username: ${insight.db.user}
+    password: ${insight.db.password}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      idle-timeout: 1200000
+      connection-test-query: SELECT 1
+      max-lifetime: 599000
+      connection-timeout: 30000
+      data-source-properties:
+        cachePrepStmts: true
+        prepStmtCacheSize: 250
+        prepStmtCacheSqlLimit: 2048
+        useServerPrepStmts: true
+        useLocalSessionState: true
+        rewriteBatchedStatements: true
+        cacheResultSetMetadata: true
+        cacheServerConfiguration: true
+        elideSetAutoCommits: true
+        maintainTimeStats: false
+  jackson:
+    time-zone: 'GMT+8'
+  web:
+    resources:
+      chain:
+        enabled: true
+        html-application-cache: true
+        strategy:
+          content:
+            enabled: true
+            paths: /**
+      static-locations: "classpath:/resources/,classpath:/static/"
+
+server:
+  servlet:
+    context-path: /Insight-2.0-is-rematch
+  port: 8080
+  forward-headers-strategy: framework
+  compression:
+    enabled: true
+    mime-types: text/html,text/xml,text/plain,text/css,text/javascript,application/javascript,application/json
+    min-response-size: 1024
+
+insight:
+  db:
+    host-port: 172.26.19.12:3306
+    schema: WebHynet
+    user: uksitdeveloper
+    password: Migrate_LDN_2021
+
+currentUserServiceUrl: /common-esb/user/currentUser
+healthCheckPath: /check
+devMode: false
+filterEnable: true
+filterUrlPattern: /*
+jwtoken: "rO0ABXNyACZvcmcuam9zZTRqLmp3ay5FbGxpcHRpY0N1cnZlSnNvbldlYktleS7tXuAQx3P/AgABTAAJY3VydmVOYW1ldAASTGphdmEvbGFuZy9TdHJpbmc7eHIAH29yZy5qb3NlNGouandrLlB1YmxpY0pzb25XZWJLZXmHF8wJFGyw/gIABloAGHdyaXRlT3V0UHJpdmF0ZUtleVRvSnNvbkwAEGNlcnRpZmljYXRlQ2hhaW50ABBMamF2YS91dGlsL0xpc3Q7TAAKcHJpdmF0ZUtleXQAGkxqYXZhL3NlY3VyaXR5L1ByaXZhdGVLZXk7TAADeDV0cQB+AAFMAAd4NXRTMjU2cQB+AAFMAAN4NXVxAH4AAXhyABlvcmcuam9zZTRqLmp3ay5Kc29uV2ViS2V5XwTUA4zT+RoCAARMAAlhbGdvcml0aG1xAH4AAUwAA2tleXQAE0xqYXZhL3NlY3VyaXR5L0tleTtMAAVrZXlJZHEAfgABTAADdXNlcQB+AAF4cHBzcgAUamF2YS5zZWN1cml0eS5LZXlSZXC9+U+ziJqlQwIABEwACWFsZ29yaXRobXEAfgABWwAHZW5jb2RlZHQAAltCTAAGZm9ybWF0cQB+AAFMAAR0eXBldAAbTGphdmEvc2VjdXJpdHkvS2V5UmVwJFR5cGU7eHB0AAJFQ3VyAAJbQqzzF/gGCFTgAgAAeHAAAACeMIGbMBAGByqGSM49AgEGBSuBBAAjA4GGAAQBsSWvJw8rdYqyyWn26Hj6CQuecfA38r6gX+z2oxjMx+H/FK2yLUOI12n7kdVdvVfAMlkn9h8DEZEHLCL+PuLqraoARw3O/pQru6N4lVk3YwEJdpmTN4PIbYZZo1cBLtiDZ431DEQqBPyIwf37Xrg3rKFRZWaudwE9XvnGzWB9cXC9WZp0AAVYLjUwOX5yABlqYXZhLnNlY3VyaXR5LktleVJlcCRUeXBlAAAAAAAAAAASAAB4cgAOamF2YS5sYW5nLkVudW0AAAAAAAAAABIAAHhwdAAGUFVCTElDdAAHTGVvbkxhaXAAcHNxAH4ACHEAfgAMdXEAfgANAAAAYTBfAgEAMBAGByqGSM49AgEGBSuBBAAjBEgwRgIBAQRBpqSkbC2AY2jmTwwzNH0GpAKZf2t3zd9LFiJyDwjHGRHhDvQf94/lRoqh5kA0ze5YSsY18dmJZFwLXH/dzfCEPpl0AAZQS0NTIzh+cQB+ABB0AAdQUklWQVRFcHBwdAAFUC01MjE="
+apiServleEnable: true
+apiServletUrlMappings: /restful/*
+authorizeServicePath: /pccw-insight-security-rest/app/common/user/authorize
+
+#apiPathMapping: "app,dev-inapi-gw-hht5.it.pccwglobal.com:443;esb,dev-inapi-gw-hht5.it.pccwglobal.com:443"
+apiPathMapping: ''
+casServer: "https://sso-sit.pccwglobal.com"
+casServerLoginUrl: /login
+#currentUserServer: "https://dev-inapi-gw-hht5.it.pccwglobal.com:8243"
+currentUserServer: ''
+currentUserServiceToken: 67a84698d166c3f0cd84bd2ed43c8b62
+#apiServer: "https://dev-inapi-gw-hht5.it.pccwglobal.com:443"
+apiServer: ''
+apiService:
+apiToken: 67a84698d166c3f0cd84bd2ed43c8b62
+apiUserkey: ed98dff356f1ecb71898e5a943466c11
+apiPrefix:
+serverName: "https://insight-sit.pccwglobal.com"

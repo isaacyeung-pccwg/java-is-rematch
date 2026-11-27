@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Invoice_Header" pageWidth="842" pageHeight="595" orientation="Landscape" whenNoDataType="AllSectionsNoDetail" columnWidth="842" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" uuid="bf7a835d-c7af-4aa7-a5ac-219ba53f787a">
+	<property name="ireport.zoom" value="3.0"/>
+	<property name="ireport.x" value="1639"/>
+	<property name="ireport.y" value="0"/>
+	<style name="Arial_5" isBlankWhenNull="true" fontName="Arial" fontSize="5"/>
+	<style name="line_0_5">
+		<pen lineWidth="0.25"/>
+	</style>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="createDate" class="java.util.Date">
+		<fieldDescription><![CDATA[createDate]]></fieldDescription>
+	</field>
+	<field name="createUser" class="java.lang.String">
+		<fieldDescription><![CDATA[createUser]]></fieldDescription>
+	</field>
+	<field name="details" class="java.lang.String">
+		<fieldDescription><![CDATA[details]]></fieldDescription>
+	</field>
+	<field name="emailTo" class="java.lang.String">
+		<fieldDescription><![CDATA[emailTo]]></fieldDescription>
+	</field>
+	<field name="fileAttachment" class="java.lang.String">
+		<fieldDescription><![CDATA[fileAttachment]]></fieldDescription>
+	</field>
+	<field name="no" class="java.lang.String">
+		<fieldDescription><![CDATA[no]]></fieldDescription>
+	</field>
+	<field name="type" class="java.lang.String">
+		<fieldDescription><![CDATA[type]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="30" splitType="Stretch">
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="34" y="17" width="1" height="12" uuid="c8515127-d80d-4400-ad37-82de5b98de74"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="139" y="17" width="1" height="12" uuid="74377320-c7f2-49b7-a21a-531552b810c6"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="346" y="17" width="1" height="12" uuid="3b795b58-4e2a-4456-8e4f-47a6093316d9"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="456" y="17" width="1" height="12" uuid="35fffa89-695a-4fd7-bbf1-00768eec66fa"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="624" y="17" width="1" height="12" uuid="ac1420c6-3632-4c45-b886-206d4479d743"/>
+			</line>
+			<staticText>
+				<reportElement x="2" y="19" width="31" height="10" uuid="f3f614a2-1c81-420a-8119-2d55782c7c04"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[No. ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="2" y="1" width="185" height="15" uuid="dc1032d4-ebb7-42ab-81b6-c5172333cdbf"/>
+				<textElement>
+					<font fontName="Arial" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Event Log]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="37" y="19" width="85" height="10" uuid="98414427-efa7-42cb-b9a6-e7f3cc55eccd"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Event/Doc Type]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="141" y="19" width="133" height="10" uuid="c21182d2-4d35-4ced-af32-9e8f87907251"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Event/Doc Details]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="349" y="19" width="95" height="10" uuid="3808d133-f9b6-4be1-b8d3-9d088d72b047"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[File Attachment]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="459" y="19" width="98" height="10" uuid="bf857484-9777-4896-bf8a-1cc6fffa8828"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Email To]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="629" y="20" width="61" height="10" uuid="45baafef-a0af-40ff-b862-aa6d7e81f693"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Create Date]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="700" y="20" width="85" height="10" uuid="66efe129-a7a5-4449-8a13-f5abd47ec0b3"/>
+				<textElement>
+					<font fontName="Arial" size="6" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Create User]]></text>
+			</staticText>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="695" y="17" width="1" height="12" uuid="4a0b730a-b8f4-4980-ab24-33be1f371745"/>
+			</line>
+			<line>
+				<reportElement style="line_0_5" x="0" y="0" width="791" height="1" uuid="5f4c85ca-d42f-4da7-be36-bb75a7a997ef"/>
+			</line>
+			<line>
+				<reportElement style="line_0_5" x="0" y="17" width="791" height="1" uuid="97cb3e28-9f8c-4c95-9cab-d07172f8398f"/>
+			</line>
+			<line>
+				<reportElement style="line_0_5" x="0" y="29" width="791" height="1" uuid="aed9c034-4151-4b4d-aaaa-5c4bb25843a7"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="791" y="0" width="1" height="30" uuid="9199bb18-e47b-4146-ad4a-713d3b1834ed"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" x="0" y="0" width="1" height="30" uuid="d4e84a8e-7599-4143-905a-376176071a0f"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="10">
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="34" y="0" width="1" height="9" isPrintWhenDetailOverflows="true" uuid="5d4947b2-d8a1-4621-b81d-b99326fbca33"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="139" y="0" width="1" height="9" isPrintWhenDetailOverflows="true" uuid="7acbf72d-5b00-4d64-ae6e-917ea85c9cd0"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="346" y="0" width="1" height="9" isPrintWhenDetailOverflows="true" uuid="484c934a-298e-460a-9e25-4104fe35b789"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="456" y="0" width="1" height="9" isPrintWhenDetailOverflows="true" uuid="08b61c9d-5271-44ac-87d6-ad010294849c"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="624" y="0" width="1" height="9" isPrintWhenDetailOverflows="true" uuid="a4d4214c-0bcf-4703-b8c0-db867adb9c6d"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="695" y="0" width="1" height="9" isPrintWhenDetailOverflows="true" uuid="ad0caf18-f8c0-4a2b-a2af-89dbb8b1e80a"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="0" y="0" width="1" height="10" isPrintWhenDetailOverflows="true" uuid="53757519-1d4a-493b-8119-4bd9158ffcc0"/>
+			</line>
+			<line>
+				<reportElement style="line_0_5" positionType="FixRelativeToBottom" x="1" y="9" width="791" height="1" uuid="a392896e-569a-45f3-896c-0502a22d3de5"/>
+			</line>
+			<line direction="BottomUp">
+				<reportElement style="line_0_5" stretchType="RelativeToBandHeight" x="791" y="0" width="1" height="9" isPrintWhenDetailOverflows="true" uuid="ef761129-bf35-4165-8bca-c139065eec89"/>
+			</line>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="2" y="0" width="31" height="8" isPrintWhenDetailOverflows="true" uuid="04bd1d4f-397e-4bd1-be2e-cced4b9dc7e3"/>
+				<textElement>
+					<font fontName="Arial" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{no}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="36" y="0" width="100" height="8" isPrintWhenDetailOverflows="true" uuid="a1787f52-586f-4a73-a498-80a7bdadbe68"/>
+				<textFieldExpression><![CDATA[$F{type}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="141" y="0" width="195" height="8" isPrintWhenDetailOverflows="true" uuid="b994fcc7-95f1-4891-aa4a-70842678b88f"/>
+				<textFieldExpression><![CDATA[$F{details}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="350" y="0" width="100" height="8" isPrintWhenDetailOverflows="true" uuid="ed9304a8-8e4b-48dd-8e55-1a7bc6cb9a99"/>
+				<textFieldExpression><![CDATA[$F{fileAttachment}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="459" y="1" width="155" height="8" isPrintWhenDetailOverflows="true" uuid="acca9da6-a3bf-47e5-954c-4a49cc7b325e"/>
+				<textFieldExpression><![CDATA[$F{emailTo}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true" pattern="dd-MMM-yyyy HH:mm:ss">
+				<reportElement style="Arial_5" x="627" y="1" width="63" height="8" isPrintWhenDetailOverflows="true" uuid="818850f9-f908-4135-87f9-9ab714d1fae9"/>
+				<textFieldExpression><![CDATA[$F{createDate}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement style="Arial_5" x="700" y="1" width="85" height="8" isPrintWhenDetailOverflows="true" uuid="c054b73b-f0bf-4fdc-9e91-0d2319a002bb"/>
+				<textFieldExpression><![CDATA[$F{createUser}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="11" splitType="Stretch"/>
+	</summary>
+</jasperReport>

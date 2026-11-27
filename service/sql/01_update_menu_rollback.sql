@@ -1,0 +1,1 @@
+update MENU_NODE set URL = '/Insight-2.0-is/index2.html' where NAME = 'Re-match Full Pay Items' limit 1;

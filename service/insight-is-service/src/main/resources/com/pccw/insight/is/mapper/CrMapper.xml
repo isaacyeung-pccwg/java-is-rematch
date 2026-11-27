@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="com.pccw.insight.is.mapper.CrMapper">
+
+	<select id="getDistinctPurchaseType" resultType="String">
+		select
+		Distinct(PurchaseType) from tblChqReq_ChargeMapping
+		WHERE Active=1 and
+		Company like '%${coEntity}%'
+		order by PurchaseType
+	</select>
+
+	<select id="getSubTypeByPurchaseType" resultType="map">
+		SELECT DISTINCT
+		tblChqReq_ChargeMapping.SubType as subType,
+		tblChqReq_SubType.SubType
+		AS subTypeName
+		FROM tblChqReq_ChargeMapping , tblChqReq_SubType
+		WHERE
+		tblChqReq_ChargeMapping.SubType = tblChqReq_SubType.ID
+		AND Active =1
+		AND PurchaseType = #{purchaseType}
+		AND Company like '%${coEntity}%'
+		ORDER BY subTypeName
+	</select>
+
+
+	<select id="getChargeTypeBySubType" resultType="map">
+		SELECT
+		tblChqReq_ChargeMapping.ID as chargeTypeId,
+		tblChqReq_ChargeMapping.ChargeType as chargeType,
+		tblChqReq_ChargeType.ChargeType as chargeTypeName,
+		tblChqReq_ChargeMapping.EpicorCode as epicorCode
+		FROM
+		tblChqReq_ChargeMapping , tblChqReq_ChargeType
+		WHERE
+		tblChqReq_ChargeMapping.ChargeType = tblChqReq_ChargeType.ID
+		AND
+		SubType = ${subType}
+		AND Company like '%${coEntity}%'
+		AND Active = 1
+		order by chargeTypeName
+	</select>
+
+	<update id="updateProcessStatus">
+		UPDATE tblChqReq
+		SET ProcessStatus='P',
+		ProcessedBy=#{username},
+		ProcessDate= NOW(),
+		FormStatus='P'
+		WHERE
+		ID=${crId} and
+		VoucherProc!='0000-00-00' and
+		VoucherReference!='' and
+		VoucherProcBy!='' and
+		ChqDelivery!='0000-00-00' and
+		PmtReference!='' and
+		ChqDeliverBy!=''
+	</update>
+
+
+	<select id="getCostRPaymentDetails" resultType="map">
+		SELECT
+		tblChqReq.ID ,tblChqReq_RCost_Details.Amount as amount,
+		tblChqReq_RCost_Details.PayAll as payAll,
+		tblChqReq_RCost_Details.PtnrPayLogID as payLogID,
+		tblPtnrPayment_Log.Payment as payment
+		FROM tblChqReq ,
+		tblChqReq_RCost_Details , tblPtnrPayment_Log
+		WHERE
+		tblChqReq.Type='COST_R'
+		AND tblChqReq.ID =
+		tblChqReq_RCost_Details.ChqReqID
+		AND
+		tblChqReq_RCost_Details.PtnrPayLogID = tblPtnrPayment_Log.ID
+		AND
+		tblChqReq.ID= ${crId}
+	</select>
+
+	<update id="updatePaymentLog">
+		UPDATE tblPtnrPayment_Log SET
+		Payment=${payment},
+		PayAll= ${payAll}
+		WHERE ID=${payLogID}
+	</update>
+
+</mapper>

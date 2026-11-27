@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="sub_payment_summary" pageWidth="550" pageHeight="842" columnWidth="550" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" uuid="58237388-89fe-4119-8463-f54b83cffe28">
+	<property name="ireport.zoom" value="2.0"/>
+	<property name="ireport.x" value="193"/>
+	<property name="ireport.y" value="0"/>
+	<style name="front_arial_10" isDefault="true" fontName="Arial" fontSize="10"/>
+	<queryString>
+		<![CDATA[select * from tblPCCostItem where ID=2]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="40" splitType="Stretch">
+			<frame>
+				<reportElement mode="Opaque" x="0" y="2" width="550" height="17" backcolor="#CCCCCC" uuid="804aecfb-c404-40ed-bed8-d291b60ba896"/>
+				<staticText>
+					<reportElement style="front_arial_10" x="15" y="2" width="535" height="15" uuid="88e22456-236a-4be2-abb0-ee9e49a31ff0"/>
+					<textElement>
+						<font isBold="true"/>
+					</textElement>
+					<text><![CDATA[Purchase details]]></text>
+				</staticText>
+			</frame>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="1" y="23" width="125" height="14" backcolor="#CCCCCC" uuid="0f2ab6e6-4376-414b-b036-3c5c6aadb132"/>
+				<textElement verticalAlignment="Middle"/>
+				<text><![CDATA[ Purchase Type - Subtype]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="130" y="23" width="66" height="14" backcolor="#CCCCCC" uuid="7e0f929e-e680-49d7-8dfa-3addb77c20a1"/>
+				<textElement verticalAlignment="Middle"/>
+				<text><![CDATA[ Charge Type]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="200" y="23" width="74" height="14" backcolor="#CCCCCC" uuid="e35a4c21-bdee-4d5b-807c-38fc7f668ebd"/>
+				<textElement verticalAlignment="Middle"/>
+				<text><![CDATA[ Region code]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="277" y="23" width="197" height="14" backcolor="#CCCCCC" uuid="b4141d69-c1fb-4bb3-b55a-4e851de2b816"/>
+				<textElement verticalAlignment="Middle"/>
+				<text><![CDATA[ Description]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="477" y="23" width="73" height="14" backcolor="#CCCCCC" uuid="c4636ed0-175e-401a-9320-d09edf5d16a6"/>
+				<textElement verticalAlignment="Middle"/>
+				<text><![CDATA[ Amount]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch"/>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="com.pccw.insight.is.mapper.UserMapper">
+
+	<select id="getUserFunction" parameterType="String" resultType="hashmap">
+		select func.FUNCTION_CD, rfRel.FUNCTION_ID, Role.ROLE_ID, A.GROUPID as
+		GROUPID, A.Region, A.Filter1
+		from FUNCTION func, ROLE_FUNCTION_REL rfRel, ROLE Role,
+		(select GroupID, Region, Filter1 from tblStaffGps where LoginName =
+		#{loginName}) A
+		where Role.code = A.GroupID
+		and rfRel.role_id = Role.ROLE_ID
+		and func.FUNCTION_ID = rfRel.FUNCTION_ID;
+	</select>
+
+
+	<select id="getPaymentRole" parameterType="String"
+		resultType="com.pccw.insight.is.exchange.PaymentRoleResponse">
+		SELECT Sequence,CodeValue, Description AS Role, Region , Filter1 as filter FROM tblGenericCode
+		AS g, tblStaffGps AS s
+		WHERE CodeType='ISStatus' AND CodeCat='Role' AND s.LoginName=#{username}
+		AND s.GroupID=g.CodeValue ORDER BY g.Sequence
+	</select>
+
+</mapper>

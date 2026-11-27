@@ -1,0 +1,1 @@
+Userky=<%=request.getSession().getAttribute("JWT_REMOTE_USER")  %>

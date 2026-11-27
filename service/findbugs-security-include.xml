@@ -1,0 +1,7 @@
+<FindBugsFilter>
+<Match>
+<Bug
+category="SECURITY,MALICIOUS_CODE,PERFORMANCE,BAD_PRACTICE,CORRECTNES
+S,MT_CORRECTNESS"/>
+</Match>
+</FindBugsFilter>

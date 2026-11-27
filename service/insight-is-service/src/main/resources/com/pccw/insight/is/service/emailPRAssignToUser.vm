@@ -1,0 +1,36 @@
+Post-transaction Purchase Request $tblPCReqHeaderId has been Saved by $userFullName.
+
+Requester :  $requester
+
+Request Date :  $requestDate
+
+Record Creation Date :  $createDate 
+
+Signed Company :  $signedCo
+
+Cost Type :  $costType 
+
+Vendor Name :  $vendorCode
+
+PR Description :  $description
+
+PR Amount (Local Curr) :  $currency $totalAmt
+	
+PR Amount (USD) :  $totalAmtUSD
+
+PO Number :  $pONum
+
+Processor :  $processor
+
+Approver :  $approver
+
+Your request has been routed to $requester for Submission.
+
+Please click below for request $tblPCReqHeaderId details.
+
+************************************************************
+Please Note: If clicking on the URL does not work,
+please copy and paste the entire URL in your browser window
+************************************************************
+
+$OldSmBasePath/Fin/online_cost/PR/CostRequest.php?ID=$tblPCReqHeaderId

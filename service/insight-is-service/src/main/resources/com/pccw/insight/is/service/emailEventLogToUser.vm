@@ -1,0 +1,22 @@
+Event Log has been added for $invoiceLongId$ISItem. Please note the change to the IS and proceed on actions when appropriate.
+
+IS ID :  $invoiceLongId
+
+Event Log Type : $eventTypeDescription
+
+#if ($eventDetail) 
+Event Log Description :  $eventDetail 
+#end
+
+#if ($attachment) 
+File Attachment :  $attachment 
+#end
+
+Please click below for Invoice Settlement $invoiceLongId details.
+
+************************************************************
+Please Note: If clicking on the URL does not work,
+please copy and paste the entire URL in your browser window
+************************************************************
+
+$invoiceIdPath/payment.php?id=$invoiceId$ISItemURL

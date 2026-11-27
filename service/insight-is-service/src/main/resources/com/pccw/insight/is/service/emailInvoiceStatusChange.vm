@@ -1,0 +1,28 @@
+Invoice Settlement $invoiceLongId has been updated by $updateUserFullName
+
+Status changed to $newInvoiceStatus
+	
+Creator :  $createFullName
+
+Functional Verifier :  $functionalVerifierFullName
+
+Payment Processor :  $paymentProcessorFullName
+
+Voucher Processor :  $voucherProcessorFullName
+
+Record Creation Date :  $invoiceCreateDate
+
+Signed Company :  $chargeToCompanyName
+
+Vendor Name :  $vendorName
+
+Invoice Amount (Local Curr) :  $currency $invoiceAmount
+
+Your request has been routed to $toUserFullName
+
+Please click below for request $invoiceLongId details.
+
+************************************************************
+Please Note: If clicking on the URL does not work,
+please copy and paste the entire URL in your browser window
+************************************************************

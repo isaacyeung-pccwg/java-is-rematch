@@ -1,0 +1,27 @@
+$urgentContent
+
+This is the email application from $userEmail who is waiting for your $header
+
+Reference number : $CRRefNo
+Request Date : $requestDate
+Requester : $staffFirst $staffLast
+Type : $type
+Amount : $ccy $chqAmt
+Payment Description : $payDesc
+
+$circuitDetails
+
+$vipMessage
+
+$comments
+
+************************************************************
+Please Note: If clicking on the URL does not work,
+please copy and paste the entire URL in your browser window
+************************************************************
+
+$TypeUrl$CRRefNo$Action
+
+For BlackBerry / Pocket PC user, please click below :
+
+$pktTypeUrl$CRRefNo$pktAction

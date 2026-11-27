@@ -1,0 +1,66 @@
+management:
+  endpoint:
+    env:
+      enabled: true
+    health:
+      show-details: always
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
+spring:
+  cloud:
+    config:
+      enabled: false
+
+  datasource:
+    jdbc-url: "jdbc:mysql://${insight.db.host-port}/${insight.db.schema}?zeroDateTimeBehavior=convertToNull&useGmtMillisForDatetimes=true&serverTimezone=Hongkong&sslMode=DISABLED&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=UTF-8"
+    url: ${spring.datasource.jdbc-url}
+    username: ${insight.db.user}
+    password: ${insight.db.password}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      idle-timeout: 1200000
+      connection-test-query: SELECT 1
+      max-lifetime: 599000
+      connection-timeout: 30000
+      data-source-properties:
+        cachePrepStmts: true
+        prepStmtCacheSize: 250
+        prepStmtCacheSqlLimit: 2048
+        useServerPrepStmts: true
+        useLocalSessionState: true
+        rewriteBatchedStatements: true
+        cacheResultSetMetadata: true
+        cacheServerConfiguration: true
+        elideSetAutoCommits: true
+        maintainTimeStats: false
+  jackson:
+    time-zone: 'GMT+8'
+
+server:
+  servlet:
+    context-path: /is-rematch-service
+  port: 8080
+  forward-headers-strategy: framework
+  compression:
+    enabled: true
+    mime-types: text/html,text/xml,text/plain,text/css,text/javascript,application/javascript,application/json
+    min-response-size: 1024
+
+insight:
+  db:
+    host-port: 172.26.19.12:3306
+    schema: WebHynet
+    user: uksitdeveloper
+    password: Migrate_LDN_2021
+
+commonEmailPrefix: https://insight-sit.pccwglobal.com
+smSenderEmail: insight-sit@pccwglobal.com
+eventLogImageFileSourcePath: /upload
+eventLogImageFileDestPath: /upload
+oldISWebUrl: https://insight-sit.pccwglobal.com/pct83/cot/invoice-settlement/eForm/inv_sttl
+javaPrefix: https://insight-sit.pccwglobal.com

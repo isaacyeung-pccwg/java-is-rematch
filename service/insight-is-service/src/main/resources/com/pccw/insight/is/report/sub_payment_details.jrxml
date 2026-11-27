@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="sub_payment_summary" pageWidth="550" pageHeight="842" columnWidth="550" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" uuid="58237388-89fe-4119-8463-f54b83cffe28">
+	<property name="ireport.zoom" value="2.0"/>
+	<property name="ireport.x" value="207"/>
+	<property name="ireport.y" value="216"/>
+	<style name="front_arial_10" isDefault="true" fontName="Arial" fontSize="10"/>
+	<queryString>
+		<![CDATA[select * from tblPCCostItem where ID=2]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="236" splitType="Stretch">
+			<frame>
+				<reportElement mode="Opaque" x="0" y="2" width="550" height="18" backcolor="#CCCCCC" uuid="804aecfb-c404-40ed-bed8-d291b60ba896"/>
+				<staticText>
+					<reportElement style="front_arial_10" x="15" y="2" width="535" height="16" uuid="88e22456-236a-4be2-abb0-ee9e49a31ff0"/>
+					<textElement>
+						<font isBold="true"/>
+					</textElement>
+					<text><![CDATA[Payment details]]></text>
+				</staticText>
+			</frame>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="1" y="219" width="102" height="14" backcolor="#FFFFFF" uuid="0f2ab6e6-4376-414b-b036-3c5c6aadb132"/>
+				<text><![CDATA[Offset with invoice]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="115" y="219" width="110" height="14" backcolor="#CCCCCC" uuid="e35a4c21-bdee-4d5b-807c-38fc7f668ebd"/>
+				<textElement verticalAlignment="Middle"/>
+				<text><![CDATA[ Amount]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="230" y="219" width="259" height="15" backcolor="#CCCCCC" uuid="b4141d69-c1fb-4bb3-b55a-4e851de2b816"/>
+				<textElement verticalAlignment="Middle"/>
+				<text><![CDATA[ Offset to]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="1" y="30" width="102" height="13" backcolor="#FFFFFF" uuid="3d24be6e-ae94-4ced-a001-ca7bed7d0b6f"/>
+				<text><![CDATA[Invoice amount :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="1" y="43" width="102" height="13" backcolor="#FFFFFF" uuid="a60a1437-299d-4093-8b70-630aa6d42e4a"/>
+				<text><![CDATA[Invoice number :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="1" y="67" width="102" height="13" backcolor="#FFFFFF" uuid="a72eee2b-2538-4476-8835-3585e1fd34ee"/>
+				<text><![CDATA[Payment amount :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="1" y="80" width="102" height="13" backcolor="#FFFFFF" uuid="9958e1d3-2dfb-40a5-a17d-e2f012a3b6fe"/>
+				<text><![CDATA[Payment method :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="1" y="93" width="102" height="13" backcolor="#FFFFFF" uuid="fc83f2ff-778f-4869-a0a4-45b1cd3b0d61"/>
+				<text><![CDATA[Supporting Document :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="1" y="122" width="130" height="13" backcolor="#FFFFFF" uuid="ea633ca7-5647-4b10-82df-a7e5e249957a"/>
+				<text><![CDATA[Supporting of expenditure]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="1" y="185" width="69" height="13" backcolor="#FFFFFF" uuid="62350213-ac26-4de0-a573-8d090e843dd7"/>
+				<text><![CDATA[Vendor :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="1" y="198" width="69" height="13" backcolor="#FFFFFF" uuid="401ea1a5-0fe2-4cd1-a545-b2bf4ee8d00f"/>
+				<text><![CDATA[Payee :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" x="1" y="161" width="548" height="12" uuid="e775b88b-9c25-471b-b5ab-4b516503ba16"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga.]]></text>
+			</staticText>
+			<textField>
+				<reportElement style="front_arial_10" x="1" y="137" width="548" height="12" uuid="aa767a54-7bcf-4367-8fad-da47e812c150"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["At vero eos et accusamus et iusto odio dignissimos ducimus qui balanditiis praesentium voluptatum"]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement style="front_arial_10" x="1" y="149" width="548" height="12" uuid="8e625a8b-ff91-4886-a03d-b9af3af99148"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[deleniti ataue corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident,]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="271" y="43" width="102" height="13" backcolor="#FFFFFF" uuid="1aef27b7-1040-49f1-a431-d16585008a1c"/>
+				<text><![CDATA[Invoice Date :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="271" y="67" width="102" height="13" backcolor="#FFFFFF" uuid="191ae2c7-920c-4f3f-bbdd-738493a34068"/>
+				<text><![CDATA[Local Amount :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="front_arial_10" mode="Opaque" x="271" y="80" width="102" height="13" backcolor="#FFFFFF" uuid="f28b9bc2-bc51-4dbf-81a8-43cc2c7a3d82"/>
+				<text><![CDATA[Payment due date :]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch"/>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>

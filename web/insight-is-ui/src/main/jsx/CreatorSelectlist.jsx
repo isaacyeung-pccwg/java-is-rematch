@@ -1,0 +1,60 @@
+import React from 'react';
+import SelectOne from './util/input/SelectOne.jsx';
+
+export default class CreatorSelectList extends React.Component {
+    constructor(props) {
+        super(props);
+        this.state = {    creators : []
+		                 ,currentUser  : props.currentUser
+		             };
+
+    }
+
+    componentDidMount() {
+
+
+        var myInit = { method: 'GET',
+               credentials: 'include',
+               headers: {
+                       'Accept': 'application/json',
+                       'Content-Type': 'application/json'
+               }
+             };
+
+
+
+	   var url = '/Insight-2.0-is-rematch/restful/app/is-service/is/historicalCreator/list';  //?invoice_id='+this.props.invoiceId;
+
+
+  fetch(url,myInit)
+    .then(function(response) {
+    if (response.status >= 400) {
+       throw new Error("Bad response from server");
+    }
+    return response.json();
+  })
+  .then(data=> {
+     console.log(data);
+     this.setState({ creators: data.creators});
+  })
+  .catch(err=> {console.log(err);
+  });
+
+    }
+
+    render() {
+        return(
+
+		   <div>
+		    <SelectOne id={this.props.id} name="" hasDefault="true" firstSelectValue="" firstSelectDisplay="" selectstyle={this.props.selectstyle} onchangefunc={this.props.creatorChange}>
+		      {this.state.creators.map(
+			      function(item){
+					    return <option value={item.login_name}>{item.last_name+', '+item.first_name + ((item.nickname==null || item.nickname=='')?'' : (', '+item.nickname))}</option>;
+				  }
+			   )}
+		    </SelectOne>
+		   </div>
+
+        );
+    }
+}
